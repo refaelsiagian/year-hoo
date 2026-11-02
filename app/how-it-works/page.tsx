@@ -33,7 +33,7 @@ export default function HowItWorks() {
           
           <div className="flex items-center gap-4">
             <Link href="/catalog" className="hidden sm:inline-block bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full font-bold transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
-              Pesan Sekarang
+              Lihat Katalog
             </Link>
             
             <button 

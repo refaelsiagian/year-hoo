@@ -8,8 +8,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Year!hoo | Planner & Jurnal Digital Siap Cetak (Printable)",
-  description: "Unduh planner tahunan, jurnal, kalender, dan stiker digital siap cetak (printable) dengan karakter ilustrasi imut. Download instan, bebas ongkir, bisa dicetak sendiri!",
+  title: "Year!hoo | Custom Planner & Jurnal Karakter Digital Siap Cetak",
+  description: "Bikin planner tahunan, jurnal, kalender, dan stiker custom dengan karakter anime/chibi impianmu! File digital resolusi tinggi (300 DPI siap cetak), bebas dipakai di tablet atau dicetak sendiri.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

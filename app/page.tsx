@@ -33,8 +33,8 @@ export default function Home() {
           </nav>
           
           <div className="flex items-center gap-4">
-            <Link href="/catalog" className="hidden sm:inline-block bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full font-bold transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
-              Lihat Katalog
+            <Link href="/how-it-works" className="hidden sm:inline-block bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-full font-bold transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+              Pesan Custom
             </Link>
             
             {/* Mobile Menu Button */}
@@ -59,8 +59,8 @@ export default function Home() {
             <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="py-2 text-primary">Home</Link>
             <Link href="/catalog" onClick={() => setIsMobileMenuOpen(false)} className="py-2 hover:text-primary">Katalog</Link>
             <Link href="/how-it-works" onClick={() => setIsMobileMenuOpen(false)} className="py-2 hover:text-primary">Cara Pesan</Link>
-            <Link href="/catalog" onClick={() => setIsMobileMenuOpen(false)} className="bg-primary text-white px-6 py-3 rounded-full font-bold shadow-md w-full mt-2">
-              Lihat Katalog
+            <Link href="/how-it-works" onClick={() => setIsMobileMenuOpen(false)} className="bg-primary text-white px-6 py-3 rounded-full font-bold shadow-md w-full mt-2">
+              Pesan Custom Sekarang
             </Link>
           </div>
         )}
@@ -71,23 +71,23 @@ export default function Home() {
         <section className="flex flex-col lg:flex-row items-center gap-12 text-center lg:text-left mt-8 sm:mt-0">
           <div className="flex-1 space-y-6 max-w-2xl mx-auto lg:mx-0">
             <div className="inline-block glass px-4 py-2 rounded-full text-primary font-bold text-xs sm:text-sm mb-2 border-primary/20">
-              ✨ Koleksi Planner & Jurnal Digital Siap Cetak (Printable)
+              ✨ Jasa Custom Planner & Jurnal Karakter Digital
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-gray-900 leading-tight">
-              Temukan Planner & <br/>
+              Custom Planner & <br/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">
-                Jurnal Digitalmu!
+                Jurnal Karakter Impianmu!
               </span>
             </h1>
             <p className="text-base sm:text-lg lg:text-xl text-gray-600">
-              Jelajahi berbagai pilihan planner tahunan, jurnal, kalender, dan stiker digital siap unduh (instant download) dengan desain karakter anime/chibi super imut. Gunakan langsung di tablet/iPad atau cetak sendiri di rumah!
+              Bikin agenda tahunan, jurnal, kalender, hingga stiker dengan karakter anime favorit, OC, atau persona imutmu. File digital resolusi tinggi (300 DPI siap cetak), bebas dipakai di tablet/iPad atau dicetak sendiri!
             </p>
             <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Link href="/catalog" className="bg-primary text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-center">
-                Jelajahi Katalog
+              <Link href="/how-it-works" className="bg-primary hover:bg-primary-dark text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-center">
+                Pesan Custom Sekarang →
               </Link>
-              <Link href="/how-it-works" className="glass px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg text-gray-700 hover:bg-white/60 transition-all text-center">
-                Cara Pesan
+              <Link href="#koleksi" className="glass px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg text-gray-700 hover:bg-white/60 transition-all text-center">
+                Lihat Koleksi Jadi
               </Link>
             </div>
           </div>
@@ -95,35 +95,169 @@ export default function Home() {
             <div className="w-full max-w-[320px] sm:max-w-md mx-auto aspect-[4/5] glass rounded-3xl p-4 sm:p-6 flex flex-col items-center justify-center transform lg:rotate-3 hover:rotate-0 transition-transform duration-500 shadow-2xl relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-orange-300/10 z-0"></div>
               {/* Product Mockup */}
-              <div className="relative z-10 w-full h-full bg-white/70 backdrop-blur-sm rounded-2xl border-2 border-primary/30 flex flex-col items-center justify-center text-center p-4 sm:p-8 space-y-4 shadow-inner">
-                <Image src="/logo-2.svg" alt="Mascot" width={100} height={100} className="opacity-90" style={{ width: 'auto', height: 'auto', maxHeight: '100px' }} />
-                <div className="space-y-1">
-                  <p className="text-gray-800 font-bold text-lg sm:text-xl">Sakura Yearly Planner</p>
-                  <p className="text-primary font-extrabold text-lg">Rp 149.000</p>
+              <div className="relative z-10 w-full h-full bg-white/80 backdrop-blur-sm rounded-2xl border-2 border-primary/30 flex flex-col items-center justify-between text-center p-4 sm:p-6 shadow-inner group">
+                <div className="w-full flex items-center justify-between border-b border-primary/10 pb-2 px-1">
+                  <span className="inline-block text-[10px] sm:text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">Custom Planner</span>
+                  <span className="text-[10px] sm:text-[11px] font-bold text-gray-400">PDF 300 DPI</span>
+                </div>
+                
+                <div className="relative w-full max-w-[190px] sm:max-w-[220px] aspect-[3/4] my-2 flex items-center justify-center">
+                  <Image 
+                    src="/maskot.png" 
+                    alt="Maskot Year!hoo" 
+                    width={240} 
+                    height={320} 
+                    className="w-full h-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-300"
+                    priority
+                  />
+                </div>
+
+                <div className="space-y-0.5 pt-1">
+                  <p className="text-gray-900 font-extrabold text-base sm:text-lg">Your Character Planner</p>
+                  <p className="text-xs text-gray-500">Bebas Request Karakter Apapun ✨</p>
+                  <p className="text-primary font-extrabold text-sm pt-0.5">Mulai Rp 69.000</p>
                 </div>
               </div>
             </div>
             {/* Floating glass elements */}
             <div className="hidden sm:flex absolute -top-6 -left-6 glass w-24 h-24 rounded-full items-center justify-center shadow-lg animate-pulse z-20">
-              <span className="text-4xl">📥</span>
+              <span className="text-4xl">🎨</span>
             </div>
-            <div className="hidden sm:flex absolute -bottom-10 -right-4 glass w-40 h-16 rounded-2xl items-center justify-center shadow-lg z-20 text-center px-2">
-              <span className="font-bold text-primary text-xs sm:text-sm">Instant Download!</span>
+            <div className="hidden sm:flex absolute -bottom-10 -right-4 glass w-44 h-16 rounded-2xl items-center justify-center shadow-lg z-20 text-center px-2">
+              <span className="font-bold text-primary text-xs sm:text-sm">Bisa Custom Desain! 🎨</span>
             </div>
           </div>
         </section>
 
-        {/* Categories Section - Berdampingan 4 Kategori */}
+        {/* Ajakan Custom Section - Posisi Utama Duluan */}
+        <section id="custom" className="px-2 sm:px-0 scroll-mt-28">
+          <div className="glass bg-gradient-to-br from-white/70 via-white/50 to-primary/10 border-2 border-primary/20 rounded-[2.5rem] p-8 sm:p-14 space-y-8 shadow-xl relative overflow-hidden">
+            {/* Dekorasi blur di dalam banner */}
+            <div className="absolute top-0 right-0 w-72 h-72 bg-primary/20 blur-[60px] rounded-full -translate-y-1/2 translate-x-1/2 z-[-1]"></div>
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-orange-300/20 blur-[50px] rounded-full translate-y-1/2 -translate-x-1/2 z-[-1]"></div>
+            
+            <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+              <div className="flex-1 text-center lg:text-left space-y-4">
+                <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-snug">
+                  Mau Bikin Planner dengan Karaktermu Sendiri? <br className="hidden sm:inline" />
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-500 italic">
+                    Yok Custom Art Karakter Favoritmu!
+                  </span>
+                </h2>
+                <p className="text-gray-600 max-w-2xl text-sm sm:text-base leading-relaxed">
+                  Tim ilustrator kami siap menggambar karakter anime favorit, Original Character (OC), idol, hingga avatar imutmu menjadi file digital resolusi tinggi (300 DPI siap cetak)—bisa langsung dipakai di GoodNotes/tablet atau dicetak mandiri!
+                </p>
+              </div>
+
+              {/* Maskot 2 di samping ajakan custom */}
+              <div className="shrink-0 relative w-44 sm:w-56 lg:w-64 aspect-[3/4] flex items-center justify-center">
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 to-orange-300/30 rounded-full blur-2xl transform scale-90"></div>
+                <Image
+                  src="/maskot2.png"
+                  alt="Maskot Year!hoo Custom"
+                  width={280}
+                  height={370}
+                  className="w-full h-full object-contain relative z-10 drop-shadow-2xl hover:scale-105 hover:-rotate-1 transition-transform duration-300"
+                />
+              </div>
+            </div>
+
+            {/* 3 Langkah Praktis Custom */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+              {[
+                { step: "01", icon: "🎨", title: "Siapkan Referensi Karakter", desc: "Kirim foto, deskripsi, atau referensi karakter yang ingin kamu buatkan plannernya." },
+                { step: "02", icon: "✏️", title: "Digambar Eksklusif", desc: "Dikerjakan oleh ilustrator kami dengan 2x kesempatan revisi minor pada tahap sketsa." },
+                { step: "03", icon: "📥", title: "File Siap Pakai & Cetak", desc: "Dapatkan file PDF & PNG 300 DPI siap pakai di tablet atau dicetak di percetakan lokal." }
+              ].map((item, idx) => (
+                <div key={idx} className="glass p-6 rounded-2xl border border-white/60 space-y-3 text-center sm:text-left hover:-translate-y-1 transition-transform">
+                  <div className="flex items-center justify-between">
+                    <span className="text-3xl">{item.icon}</span>
+                    <span className="text-xs font-black text-primary/70 bg-primary/10 px-2.5 py-1 rounded-full">{item.step}</span>
+                  </div>
+                  <h3 className="text-base font-bold text-gray-900">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <Link href="/how-it-works" className="w-full sm:w-auto bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full font-bold text-base sm:text-lg transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-center">
+                Lihat Cara & Alur Pesan Custom →
+              </Link>
+              <a
+                href="https://wa.me/6285380492753?text=Halo%20Admin%20Year!hoo,%20saya%20mau%20konsultasi%20pesanan%20custom%20planner%20dong!"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto glass hover:bg-white text-gray-800 border border-gray-200 hover:border-primary px-8 py-4 rounded-full font-bold text-base transition-all flex items-center justify-center gap-2"
+              >
+                <span>💬</span> Chat Konsultasi via WhatsApp
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* Highlight Catalog Section - Sekunder jika ingin yang sudah siap pakai */}
+        <section id="koleksi" className="space-y-12 relative px-2 sm:px-0 scroll-mt-28">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[800px] aspect-video bg-primary/10 blur-[60px] sm:blur-[100px] rounded-full z-[-1]"></div>
+          
+          <div className="flex flex-col sm:flex-row justify-between items-end gap-4 px-4 sm:px-0">
+            <div className="space-y-2 text-left">
+              <div className="inline-block glass px-3.5 py-1 rounded-full text-primary font-bold text-xs border border-primary/20">
+                ✨ Koleksi Siap Unduh
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">
+                Atau Mau yang Sudah Siap Unduh?
+              </h2>
+              <p className="text-sm sm:text-base text-gray-600">
+                Nggak mau nunggu antrean gambar custom? Pilih dari koleksi desain orisinal Year!hoo yang langsung siap kamu download detik ini juga.
+              </p>
+            </div>
+            <Link href="/catalog" className="glass hover:bg-white text-primary font-bold px-6 py-2.5 rounded-full transition-colors text-sm sm:text-base shrink-0 border border-primary/20 hover:border-primary">
+              Buka Semua Katalog →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-4">
+            {[
+              { id: 9, name: "Sanrio Characters Calendar 2026", category: "Kalender", price: 69000, icon: "🎀", image: "/products/sanrio-calendar-cover.png", isAvailable: true },
+              { id: 1, name: "Sakura Chibi Yearly Planner", category: "Yearly Book", price: 149000, icon: "🌸", isAvailable: false },
+              { id: 2, name: "Midnight Owl Journal", category: "Journal", price: 89000, icon: "🦉", isAvailable: false },
+              { id: 3, name: "Cute Mascot Sticker Pack", category: "Sticker", price: 15000, icon: "⭐", isAvailable: false },
+            ].map(product => (
+              <Link key={product.id} href={`/catalog/${product.id}`} className="glass p-6 rounded-3xl flex flex-col items-center text-center space-y-4 hover:-translate-y-2 transition-transform duration-300 shadow-md group">
+                <div className="w-full aspect-square bg-white/50 rounded-2xl flex items-center justify-center p-4 relative overflow-hidden group-hover:bg-white/80 transition-colors">
+                  {product.isAvailable === false && (
+                    <span className="absolute top-3 right-3 z-10 text-[11px] font-bold px-3 py-1 rounded-full bg-rose-50/95 text-rose-600 border border-rose-200 shadow-sm backdrop-blur-md">
+                      Tidak Tersedia
+                    </span>
+                  )}
+                  {product.image ? (
+                    <Image src={product.image} alt={product.name} width={280} height={180} className="w-full h-full object-contain rounded-xl group-hover:scale-105 transition-transform duration-300" />
+                  ) : (
+                    <Image src="/logo-2.svg" alt={product.name} width={80} height={80} className="opacity-70 object-contain group-hover:scale-110 transition-transform duration-300" />
+                  )}
+                </div>
+                <div className="w-full text-left space-y-1">
+                  <div className="text-xs font-bold text-primary uppercase tracking-wider">{product.category}</div>
+                  <h3 className="text-lg font-bold text-gray-900 leading-tight group-hover:text-primary transition-colors line-clamp-1">{product.name}</h3>
+                  <div className="text-xl font-extrabold text-gray-800 pt-2">Rp {product.price.toLocaleString('id-ID')}</div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* Categories Section - 4 Kategori Format */}
         <section className="space-y-10 relative px-2 sm:px-0">
           <div className="text-center space-y-3 max-w-2xl mx-auto">
             <div className="inline-block glass px-4 py-1.5 rounded-full text-primary font-bold text-xs sm:text-sm border-primary/20">
-              ✨ Koleksi Produk
+              📂 Pilihan Format
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
-              Pilihan Lini Produk Year!hoo
+              Format Produk yang Bisa Kamu Custom / Unduh
             </h2>
             <p className="text-sm sm:text-base text-gray-600">
-              Setiap produk dirancang khusus dengan ilustrasi karakter eksklusif untuk menemani berbagai aktivitasmu.
+              Pilih format kebutuhanmu, baik untuk digambar custom maupun template siap pakai yang siap cetak mandiri.
             </p>
           </div>
 
@@ -193,71 +327,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Highlight Catalog Section - 4 Produk Berdampingan */}
-        <section className="space-y-12 relative px-2 sm:px-0">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[800px] aspect-video bg-primary/10 blur-[60px] sm:blur-[100px] rounded-full z-[-1]"></div>
-          
-          <div className="flex flex-col sm:flex-row justify-between items-end gap-4 px-4 sm:px-0">
-            <div className="space-y-2 text-left">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">Koleksi Unggulan</h2>
-              <p className="text-sm sm:text-base text-gray-600">Pilihan terfavorit dari Year!hoo minggu ini.</p>
-            </div>
-            <Link href="/catalog" className="glass hover:bg-white text-primary font-bold px-6 py-2 rounded-full transition-colors text-sm sm:text-base shrink-0">
-              Lihat Selengkapnya →
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-4">
-            {[
-              { id: 9, name: "Sanrio Characters Calendar 2026", category: "Kalender", price: 69000, icon: "🎀", image: "/products/sanrio-calendar-cover.png", isAvailable: true },
-              { id: 1, name: "Sakura Chibi Yearly Planner", category: "Yearly Book", price: 149000, icon: "🌸", isAvailable: false },
-              { id: 2, name: "Midnight Owl Journal", category: "Journal", price: 89000, icon: "🦉", isAvailable: false },
-              { id: 3, name: "Cute Mascot Sticker Pack", category: "Sticker", price: 15000, icon: "⭐", isAvailable: false },
-            ].map(product => (
-              <Link key={product.id} href={`/catalog/${product.id}`} className="glass p-6 rounded-3xl flex flex-col items-center text-center space-y-4 hover:-translate-y-2 transition-transform duration-300 shadow-md group">
-                <div className="w-full aspect-square bg-white/50 rounded-2xl flex items-center justify-center p-4 relative overflow-hidden group-hover:bg-white/80 transition-colors">
-                  {product.isAvailable === false && (
-                    <span className="absolute top-3 right-3 z-10 text-[11px] font-bold px-3 py-1 rounded-full bg-rose-50/95 text-rose-600 border border-rose-200 shadow-sm backdrop-blur-md">
-                      Tidak Tersedia
-                    </span>
-                  )}
-                  {product.image ? (
-                    <Image src={product.image} alt={product.name} width={280} height={180} className="w-full h-full object-contain rounded-xl group-hover:scale-105 transition-transform duration-300" />
-                  ) : (
-                    <Image src="/logo-2.svg" alt={product.name} width={80} height={80} className="opacity-70 object-contain group-hover:scale-110 transition-transform duration-300" />
-                  )}
-                </div>
-                <div className="w-full text-left space-y-1">
-                  <div className="text-xs font-bold text-primary uppercase tracking-wider">{product.category}</div>
-                  <h3 className="text-lg font-bold text-gray-900 leading-tight group-hover:text-primary transition-colors line-clamp-1">{product.name}</h3>
-                  <div className="text-xl font-extrabold text-gray-800 pt-2">Rp {product.price.toLocaleString('id-ID')}</div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* Custom Banner Opsi Terakhir */}
-        <section className="px-2 sm:px-0">
-          <div className="glass bg-gradient-to-br from-white/60 to-primary/10 border-2 border-primary/20 rounded-[2rem] p-8 sm:p-12 text-center space-y-6 shadow-xl relative overflow-hidden">
-            {/* Dekorasi blur di dalam banner */}
-            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-[50px] rounded-full -translate-y-1/2 translate-x-1/2 z-[-1]"></div>
-            
-            <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 leading-snug max-w-3xl mx-auto">
-              Tidak menemukan karakter yang kamu mau? <br/>
-              <span className="text-primary italic">Yok custom digital art aja 🤭</span>
-            </h2>
-            <p className="text-gray-600 max-w-xl mx-auto text-sm sm:text-base">
-              Tim ilustrator kami siap menggambar karakter impianmu menjadi file digital resolusi tinggi (300 DPI) siap pakai di tablet atau siap kamu cetak sendiri!
-            </p>
-            <div className="pt-4">
-              <Link href="/how-it-works" className="inline-block bg-gray-900 hover:bg-black text-white px-8 py-4 rounded-full font-bold text-base sm:text-lg transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
-                Lihat Cara Pesan Custom
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* FAQ Section */}
         <section id="faq" className="space-y-12">
           <div className="text-center space-y-4 px-4">
@@ -266,7 +335,8 @@ export default function Home() {
           </div>
           <div className="max-w-3xl mx-auto space-y-4 px-2 sm:px-0 mt-8">
             {[
-              { q: "Apa itu Year!hoo?", a: "Year!hoo adalah studio kreatif produk digital yang menghadirkan planner tahunan, jurnal, kalender, dan stiker karakter imut berformat digital siap unduh (instant download). Kamu bebas menggunakannya di tablet/gadget atau mencetaknya sendiri (printable) kapan saja." },
+              { q: "Apa itu Year!hoo?", a: "Year!hoo adalah studio kreatif produk digital yang fokus pada pembuatan custom planner tahunan, jurnal, kalender meja/dinding, dan stiker berkarakter imut. Kamu bisa request karakter favoritmu untuk digambar secara eksklusif atau langsung memilih koleksi desain yang sudah siap unduh." },
+              { q: "Bagaimana cara memesan desain custom dengan karakter sendiri?", a: "Caranya sangat mudah! Kamu cukup menyiapkan referensi karakter (bisa anime, Original Character/OC, maskot, atau idol) lalu hubungi admin via WhatsApp atau halaman Cara Pesan. Tim ilustrator kami akan membuatkan sketsa dan menyelesaikannya dalam file resolusi tinggi (300 DPI)." },
               { q: "Apakah Year!hoo menjual dan mengirimkan produk fisik?", a: "Tidak. Seluruh produk Year!hoo berbentuk file digital (PDF High-Res, PNG) yang langsung dapat diunduh setelah pembayaran. Kami tidak menjual produk cetak fisik dan tidak ada pengiriman kurir ekspedisi, sehingga 100% bebas biaya ongkir!" },
               { q: "Bagaimana cara jika saya ingin mencetaknya sendiri?", a: "Sangat mudah! Setiap file kami sediakan dalam resolusi tinggi standar percetakan (300 DPI siap cetak). Kamu bisa mencetaknya menggunakan printer di rumah atau membawanya ke percetakan lokal terdekat. Panduan saran jenis kertas dan ukuran cetak juga tersedia di setiap detail produk." },
               { q: "Aplikasi apa saja yang kompatibel dengan produk digital Year!hoo?", a: "File planner dan jurnal kami berformat PDF yang kompatibel dengan aplikasi catatan digital populer seperti GoodNotes, Notability, Samsung Notes, CollaNote, Kilonotes, maupun PDF viewer di laptop/PC." }
