@@ -55,6 +55,144 @@ export const products: Product[] = [
     ]
   },
   {
+    id: 10,
+    name: "Chasing Jade Yearly Planner",
+    category: "Yearly Book",
+    price: 149000,
+    originalPrice: 189000,
+    rating: 5.0,
+    reviews: 148,
+    sold: 420,
+    icon: "🎋",
+    badge: "Drama Series Edition",
+    isAvailable: true,
+    image: "/products/chasing-jade-jan.png",
+    gallery: [
+      "/products/chasing-jade-jan.png",
+      "/products/chasing-jade-cover.png",
+      "/products/chasing-jade-apr.png"
+    ],
+    tagline: "Template planner tahunan 2027 tema drama Chasing Jade (逐玉) estetis lengkap dengan monthly calendar & goal tracker.",
+    description: "File digital planner tahunan edisi Chasing Jade (逐玉) terinspirasi dari visual sinematik dan puitis drama xianxia favorit. Dilengkapi kalender tahunan 2027 lengkap, monthly spread tematik (seperti edisi Januari '一月新春' dan April '四月槐月' dengan estetika angsa hitam-putih), kolom monthly goals, to-do list, dan ruang catatan luas. Format PDF beresolusi tinggi (300 DPI) yang sangat nyaman digunakan di GoodNotes/tablet atau dicetak mandiri menjadi buku agenda jilid fisik.",
+    specs: {
+      "Format File": "Digital PDF High-Resolution (300 DPI Print-Ready)",
+      "Saran Ukuran Cetak": "A5 (14.8 x 21 cm) atau B5 Landscape",
+      "Saran Kertas Cetak": "Bookpaper Cream 90-100gsm atau Matte Paper (nyaman untuk mata)",
+      "Saran Jilid": "Spiral kawat ganda, binder loose-leaf A5, atau lem panas",
+      "Kompatibilitas Digital": "GoodNotes, Notability, Samsung Notes, CollaNote, PDF Readers",
+      "Metode Pengiriman": "Instant Download (Link Google Drive via WhatsApp)",
+      "Lisensi": "Penggunaan Pribadi (Bebas dicetak berulang untuk keperluan sendiri)"
+    },
+    highlights: [
+      "Desain estetis khas drama Chasing Jade dengan sentuhan kaligrafi oriental dan foto sinematik",
+      "Lengkap dengan kalender 2027, monthly layout, dan lembar goals bulanan",
+      "Resolusi 300 DPI super tajam siap cetak atau dipakai di tablet",
+      "File digital instan tanpa biaya ongkir dan tanpa repot pengiriman fisik"
+    ]
+  },
+  {
+    id: 11,
+    name: "Blue Blooming Sticker Pack",
+    category: "Sticker",
+    price: 15000,
+    originalPrice: 25000,
+    rating: 5.0,
+    reviews: 86,
+    sold: 340,
+    icon: "🪻",
+    badge: "Aesthetic Floral",
+    isAvailable: true,
+    image: "/products/blue-blooming-stickers.png",
+    gallery: [
+      "/products/blue-blooming-stickers.png"
+    ],
+    tagline: "Paket stiker digital bunga mekar biru & kupu-kupu estetis format PNG transparan & PDF printable sheet.",
+    description: "Koleksi stiker digital bertema Blue Blooming yang menghadirkan keindahan aneka bunga mekar bernuansa biru lembut dan kupu-kupu cat air. Disediakan dalam format PNG transparan beresolusi tinggi (300 DPI) yang siap disisipkan langsung ke GoodNotes, Notability, atau WhatsApp Sticker, serta lembar printable PDF jika ingin kamu cetak di kertas stiker sendiri.",
+    specs: {
+      "Format File": "Digital PNG Transparan (High-Res 300 DPI) + PDF Printable Sheet",
+      "Jumlah Aset": "11 Elemen Ilustrasi Terpisah",
+      "Saran Ukuran Cetak": "A5 / A6 Sheet",
+      "Saran Kertas Cetak": "Kertas Stiker Vinyl Doff/Matte atau Stiker Transparan",
+      "Kompatibilitas Digital": "GoodNotes Elements, Notability, Samsung Notes, Procreate",
+      "Metode Pengiriman": "Instant Download (Link Google Drive via WhatsApp)",
+      "Lisensi": "Penggunaan Pribadi (Bebas dicetak berulang untuk keperluan sendiri)"
+    },
+    highlights: [
+      "11 elemen ilustrasi bunga biru dan kupu-kupu cat air beresolusi tinggi (300 DPI)",
+      "Background transparan siap pakai di aplikasi journaling tablet & laptop",
+      "Lembar PDF rapi siap cetak di kertas stiker vinyl favoritmu di rumah/percetakan",
+      "Akses unduh instan tanpa menunggu kurir ekspedisi dan bebas ongkir"
+    ]
+  },
+  {
+    id: 12,
+    name: "Shining Bloom Sticker Pack",
+    category: "Sticker",
+    price: 15000,
+    originalPrice: 25000,
+    rating: 4.9,
+    reviews: 72,
+    sold: 290,
+    icon: "🌻",
+    badge: "Warm Floral",
+    isAvailable: true,
+    image: "/products/shining-bloom-stickers.png",
+    gallery: [
+      "/products/shining-bloom-stickers.png"
+    ],
+    tagline: "Paket stiker digital bunga matahari & floral kuning cerah hangat format PNG transparan & PDF printable sheet.",
+    description: "Koleksi stiker digital Shining Bloom yang memancarkan energi positif dengan ragam ilustrasi bunga matahari, aster liar, dan kuncup mekar bernuansa kuning keemasan. Format PNG transparan beresolusi tinggi (300 DPI) yang memudahkan dekorasi catatan digital di tablet atau dicetak sendiri menjadi stiker fisik yang ceria.",
+    specs: {
+      "Format File": "Digital PNG Transparan (High-Res 300 DPI) + PDF Printable Sheet",
+      "Jumlah Aset": "10 Elemen Ilustrasi Bunga Kuning Terpisah",
+      "Saran Ukuran Cetak": "A5 / A6 Sheet",
+      "Saran Kertas Cetak": "Kertas Stiker Vinyl Glossy / Matte Paper",
+      "Kompatibilitas Digital": "GoodNotes, Notability, CollaNote, Digital Planners",
+      "Metode Pengiriman": "Instant Download (Link Google Drive via WhatsApp)",
+      "Lisensi": "Penggunaan Pribadi (Bebas dicetak berulang untuk keperluan sendiri)"
+    },
+    highlights: [
+      "Ilustrasi bunga kuning hangat dan ceria untuk mood booster harian",
+      "Format PNG transparan resolusi tinggi (300 DPI tidak pecah)",
+      "Siap cetak di kertas stiker sendiri atau langsung pakai di GoodNotes",
+      "File digital instan bebas ongkos kirim"
+    ]
+  },
+  {
+    id: 13,
+    name: "Cuty Bee Sticker Pack",
+    category: "Sticker",
+    price: 15000,
+    originalPrice: 25000,
+    rating: 5.0,
+    reviews: 110,
+    sold: 480,
+    icon: "🐝",
+    badge: "Cute & Sweet",
+    isAvailable: true,
+    image: "/products/cuty-bee-stickers.png",
+    gallery: [
+      "/products/cuty-bee-stickers.png"
+    ],
+    tagline: "Paket stiker lebah imut, sarang madu, dan bunga ceria format PNG transparan & PDF printable sheet.",
+    description: "Paket stiker digital Cuty Bee berisi aneka karakter lebah madu gemas dengan berbagai ekspresi dan pose ceria, lengkap dengan sarang madu serta kotak lebah kayu bermekaran bunga. Cocok untuk menghias digital planner harian, bullet journal, stiker chat WhatsApp, atau dicetak mandiri di rumah!",
+    specs: {
+      "Format File": "Digital PNG Transparan (High-Res 300 DPI) + PDF Printable Sheet",
+      "Jumlah Aset": "10 Elemen Ilustrasi Karakter Lebah & Sarang Madu",
+      "Saran Ukuran Cetak": "A5 / A6 Sheet",
+      "Saran Kertas Cetak": "Kertas Stiker Vinyl Matte / HVS Sticker Paper",
+      "Kompatibilitas Digital": "GoodNotes Elements, Notability, WhatsApp Stickers",
+      "Metode Pengiriman": "Instant Download (Link Google Drive via WhatsApp)",
+      "Lisensi": "Penggunaan Pribadi (Bebas dicetak berulang untuk keperluan sendiri)"
+    },
+    highlights: [
+      "Karakter lebah madu super imut dengan warna cerah tajam",
+      "File PNG individual berlatar transparan siap pakai",
+      "Bisa dicetak berulang kali untuk stiker botol minum, tumbler, atau laptop",
+      "Instan download tanpa biaya pengiriman fisik"
+    ]
+  },
+  {
     id: 1,
     name: "Sakura Chibi Yearly Planner",
     category: "Yearly Book",

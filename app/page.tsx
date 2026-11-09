@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import { products } from "@/lib/products";
 
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -218,12 +219,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-4">
-            {[
-              { id: 9, name: "Sanrio Characters Calendar 2026", category: "Kalender", price: 69000, icon: "🎀", image: "/products/sanrio-calendar-cover.png", isAvailable: true },
-              { id: 1, name: "Sakura Chibi Yearly Planner", category: "Yearly Book", price: 149000, icon: "🌸", isAvailable: false },
-              { id: 2, name: "Midnight Owl Journal", category: "Journal", price: 89000, icon: "🦉", isAvailable: false },
-              { id: 3, name: "Cute Mascot Sticker Pack", category: "Sticker", price: 15000, icon: "⭐", isAvailable: false },
-            ].map(product => (
+            {products.filter(p => p.isAvailable).slice(0, 4).map(product => (
               <Link key={product.id} href={`/catalog/${product.id}`} className="glass p-6 rounded-3xl flex flex-col items-center text-center space-y-4 hover:-translate-y-2 transition-transform duration-300 shadow-md group">
                 <div className="w-full aspect-square bg-white/50 rounded-2xl flex items-center justify-center p-4 relative overflow-hidden group-hover:bg-white/80 transition-colors">
                   {product.isAvailable === false && (
