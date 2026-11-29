@@ -80,6 +80,9 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
             <Link href="/catalog" className="text-primary transition-colors">
               Katalog
             </Link>
+            <Link href="/community" className="hover:text-primary transition-colors">
+              Komunitas
+            </Link>
             <Link href="/how-it-works" className="hover:text-primary transition-colors">
               Cara Pesan
             </Link>
@@ -116,6 +119,9 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
             </Link>
             <Link href="/catalog" onClick={() => setIsMobileMenuOpen(false)} className="py-2 text-primary">
               Katalog
+            </Link>
+            <Link href="/community" onClick={() => setIsMobileMenuOpen(false)} className="py-2 hover:text-primary">
+              Komunitas
             </Link>
             <Link href="/how-it-works" onClick={() => setIsMobileMenuOpen(false)} className="py-2 hover:text-primary">
               Cara Pesan
@@ -299,6 +305,13 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
                   <span>{copiedLink ? "Tersalin!" : "Bagikan Link"}</span>
                 </button>
               </div>
+              <Link
+                href={`/community?quote=${product.id}`}
+                className="w-full glass bg-white/70 hover:bg-white text-primary py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center transition-all border border-primary/30 hover:border-primary flex items-center justify-center gap-2"
+              >
+                <span>💬</span>
+                <span>Kutip &amp; Ceritakan di Komunitas</span>
+              </Link>
             </div>
 
 
