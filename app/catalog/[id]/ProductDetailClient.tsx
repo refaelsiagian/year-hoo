@@ -290,13 +290,24 @@ export default function ProductDetailClient({ product }: ProductDetailClientProp
               )}
 
               <div className="grid grid-cols-2 gap-3">
-                <button
-                  type="button"
-                  onClick={handleLynkClick}
-                  className="glass bg-white/70 hover:bg-white text-gray-800 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center transition-all border border-gray-200 hover:border-primary flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <span>🔗</span> Lynk.id Store
-                </button>
+                {product.lynkUrl ? (
+                  <a
+                    href={product.lynkUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="glass bg-white/70 hover:bg-white text-gray-800 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center transition-all border border-gray-200 hover:border-primary flex items-center justify-center gap-2"
+                  >
+                    <span>🔗</span> Lynk.id Store
+                  </a>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={handleLynkClick}
+                    className="glass bg-white/70 hover:bg-white text-gray-800 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center transition-all border border-gray-200 hover:border-primary flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <span>🔗</span> Lynk.id Store
+                  </button>
+                )}
                 <button
                   onClick={handleCopyLink}
                   className="glass bg-white/70 hover:bg-white text-gray-800 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center transition-all border border-gray-200 hover:border-primary flex items-center justify-center gap-2"

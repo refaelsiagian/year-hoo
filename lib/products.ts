@@ -16,6 +16,7 @@ export interface Product {
   highlights: string[];
   image?: string;
   gallery?: string[];
+  lynkUrl?: string;
 }
 
 export const products: Product[] = [
@@ -31,6 +32,7 @@ export const products: Product[] = [
     icon: "🎀",
     badge: "Special Edition",
     isAvailable: true,
+    lynkUrl: "https://lynk.id/dhushab/9dmzzzxjgew9",
     image: "/products/sanrio-calendar-cover.png",
     gallery: [
       "/products/sanrio-calendar-cover.png",
@@ -58,14 +60,15 @@ export const products: Product[] = [
     id: 10,
     name: "Chasing Jade Yearly Planner",
     category: "Yearly Book",
-    price: 149000,
-    originalPrice: 189000,
+    price: 5000,
+    originalPrice: 10000,
     rating: 5.0,
     reviews: 148,
     sold: 420,
     icon: "🎋",
     badge: "Drama Series Edition",
     isAvailable: true,
+    lynkUrl: "https://lynk.id/dhushab/zm733g780qqp",
     image: "/products/chasing-jade-jan.png",
     gallery: [
       "/products/chasing-jade-jan.png",
@@ -283,14 +286,20 @@ export const products: Product[] = [
     id: 3,
     name: "Cute Mascot Sticker Pack",
     category: "Sticker",
-    price: 15000,
-    originalPrice: 20000,
+    price: 10000,
+    originalPrice: 15000,
     rating: 4.9,
     reviews: 320,
     sold: 1200,
     icon: "⭐",
     badge: "Top Seller",
-    isAvailable: false,
+    isAvailable: true,
+    lynkUrl: "https://lynk.id/dhushab/yyw55vxvoyo0",
+    image: "/products/cute-mascot-1.png",
+    gallery: [
+      "/products/cute-mascot-1.png",
+      "/products/cute-mascot-2.png"
+    ],
     tagline: "Paket stiker digital PNG transparan & lembar printable PDF siap cetak stiker sendiri!",
     description: "Koleksi stiker maskot imut Year!hoo dalam format file digital. Dilengkapi file PNG transparan individual untuk aplikasi catatan digital (GoodNotes elements) serta lembar PDF A6 siap cetak di kertas stiker vinyl/matte sendiri di rumah.",
     specs: {
